@@ -1,0 +1,54 @@
+{
+    "experiment": {
+        "benchmark": "Jetstream CLI",
+        "date": "2026-11-05T16:42:59.205465",
+        "user": "khajashabbirahmed",
+        "branch": "dev3",
+        "commit": "9732e929afa0ade4784ec1e688c939bfbc539b3f"
+    },
+    "system": {
+        "platform": {
+            "system": "Darwin",
+            "release": "24.6.0",
+            "version": "Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132",
+            "machine": "arm64",
+            "processor": "arm",
+            "node": "Mac.lan",
+            "platform_version": "15.6",
+            "sys_platform": "darwin",
+            "python": "3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]",
+            "python_version": "3.15.2",
+            "python_pip": null
+        }
+    },
+    "timers": [
+        {
+            "name": "provider_list",
+            "status": "ok",
+            "time": 0.0033,
+            "sum": 0.0033,
+            "msg": null
+        },
+        {
+            "name": "provider_set",
+            "status": "ok",
+            "time": 0.0014,
+            "sum": 0.0014,
+            "msg": null
+        },
+        {
+            "name": "start",
+            "status": "ok",
+            "time": 87.5994,
+            "sum": 87.5994,
+            "msg": null
+        },
+        {
+            "name": "list",
+            "status": "ok",
+            "time": 1.258,
+            "sum": 1.258,
+            "msg": null
+        }
+    ]
+}

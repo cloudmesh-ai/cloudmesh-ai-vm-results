@@ -1,0 +1,82 @@
+{
+    "experiment": {
+        "benchmark": "Multipass CLI",
+        "date": "2026-11-19T01:04:15.267528",
+        "user": "khajashabbirahmed",
+        "branch": "dev3",
+        "commit": "27655742ac42b51d8c98cd50dcd86c0607df4292"
+    },
+    "system": {
+        "platform": {
+            "system": "Darwin",
+            "release": "24.6.0",
+            "version": "Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132",
+            "machine": "arm64",
+            "processor": "arm",
+            "node": "Khajas-MacBook-Air.local",
+            "platform_version": "15.6",
+            "sys_platform": "darwin",
+            "python": "3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]",
+            "python_version": "3.15.2",
+            "python_pip": null
+        }
+    },
+    "timers": [
+        {
+            "name": "provider_list",
+            "status": "ok",
+            "time": 0.0071,
+            "sum": 0.0071,
+            "msg": null
+        },
+        {
+            "name": "provider_set",
+            "status": "ok",
+            "time": 0.0018,
+            "sum": 0.0018,
+            "msg": null
+        },
+        {
+            "name": "start",
+            "status": "ok",
+            "time": 40.6614,
+            "sum": 40.6614,
+            "msg": null
+        },
+        {
+            "name": "list",
+            "status": "ok",
+            "time": 0.0731,
+            "sum": 0.0731,
+            "msg": null
+        },
+        {
+            "name": "stop",
+            "status": "ok",
+            "time": 3.6385,
+            "sum": 3.6385,
+            "msg": null
+        },
+        {
+            "name": "delete",
+            "status": "ok",
+            "time": 0.0704,
+            "sum": 0.0704,
+            "msg": null
+        },
+        {
+            "name": "images",
+            "status": "ok",
+            "time": 0.0615,
+            "sum": 0.0615,
+            "msg": null
+        },
+        {
+            "name": "flavors",
+            "status": "ok",
+            "time": 0.0011,
+            "sum": 0.0011,
+            "msg": null
+        }
+    ]
+}

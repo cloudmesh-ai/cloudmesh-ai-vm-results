@@ -1,0 +1,56 @@
+Benchmark: Multipass CLI
+Date: 2026-11-19 01:04:15
+User: khajashabbirahmed
+Branch: dev3
+Commit: 27655742ac42b51d8c98cd50dcd86c0607df4292
+----------------------------------------
+container.present: false
+cpu: Apple M4
+cpu.temp: null
+cpu_cores: 10
+cpu_count: 10
+cpu_threads: 10
+date: '2026-11-19 01:04:15.225662'
+frequency: 4
+gpu.note: Unified Memory
+gpu.present: true
+gpu.total_vram: 16.0 GiB
+gpu.vendor: Apple
+mem.active: 2.6 GiB
+mem.available: 4.7 GiB
+mem.free: 1.6 GiB
+mem.inactive: 3.0 GiB
+mem.percent: 70.7%
+mem.total: 16.0 GiB
+mem.used: 4.6 GiB
+mem.wired: 2.0 GiB
+net.high_speed: false
+net.interfaces: []
+numa.present: false
+platform.version: '15.6'
+python: 3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: darwin
+thermal.present: false
+uname.machine: arm64
+uname.node: Khajas-MacBook-Air.local
+uname.processor: arm
+uname.release: 24.6.0
+uname.system: Darwin
+uname.version: 'Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132'
+user: khajashabbirahmed
+
+
+--- Benchmark Results (Current Thread) ---
+Timer                          Status     Time (s)   Sum (s)    Msg
+----------------------------------------------------------------------
+provider_list                  ok         0.007      0.007      
+provider_set                   ok         0.002      0.002      
+start                          ok         40.661     40.661     
+list                           ok         0.073      0.073      
+stop                           ok         3.639      3.639      
+delete                         ok         0.07       0.07       
+images                         ok         0.062      0.062      
+flavors                        ok         0.001      0.001      
+
