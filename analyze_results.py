@@ -137,6 +137,13 @@ def main():
     df_raw = load_data(RESULTS_DIR)
     if df_raw.empty: return
     
+    # Check that all timers have non-null time values
+    if df_raw['time'].isnull().any():
+        missing = df_raw[df_raw['time'].isnull()]
+        print("\nWarning: Some timers have missing time values:")
+        for _, row in missing.iterrows():
+            print(f" - Benchmark: {row['benchmark']}, Operation: {row['operation']}, Date: {row['date']}")
+    
     # Filter to only include benchmarks that contain "CLI" in their name
     df = df_raw[df_raw['benchmark'].str.contains('CLI', case=False, na=False)].copy()
     

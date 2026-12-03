@@ -1,0 +1,56 @@
+Benchmark: Multipass CLI
+Date: 2026-12-03 05:01:48
+User: gregor
+Branch: dev4
+Commit: b62e33b5071ad2423ae607462182959d1aa8a1f9
+----------------------------------------
+container.present: false
+cpu: Apple M1 Max
+cpu.temp: null
+cpu_cores: 10
+cpu_count: 10
+cpu_threads: 10
+date: '2026-12-03 05:01:48.202879'
+frequency: 3228
+gpu.note: Unified Memory
+gpu.present: true
+gpu.total_vram: 64.0 GiB
+gpu.vendor: Apple
+mem.active: 19.5 GiB
+mem.available: 24.1 GiB
+mem.free: 4.7 GiB
+mem.inactive: 19.2 GiB
+mem.percent: 62.3%
+mem.total: 64.0 GiB
+mem.used: 23.7 GiB
+mem.wired: 4.2 GiB
+net.high_speed: false
+net.interfaces: []
+numa.present: false
+platform.version: 27.2.1
+python: 3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: darwin
+thermal.present: false
+uname.machine: arm64
+uname.node: g-macpro
+uname.processor: arm
+uname.release: 27.2.0
+uname.system: Darwin
+uname.version: 'Darwin Kernel Version 27.2.0: Thu Oct 15 00:02:46 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6000'
+user: gregor
+
+
+--- Benchmark Results (Current Thread) ---
+Timer                          Status     Time (s)   Sum (s)    Msg
+----------------------------------------------------------------------
+provider_list                  ok         0.007      0.007      
+provider_set                   ok         0.003      0.003      
+start                          ok         32.247     32.247     
+list                           ok         0.076      0.076      
+stop                           ok         3.762      3.762      
+delete                         ok         0.135      0.135      
+images                         ok         0.038      0.038      
+flavors                        ok         0.001      0.001      
+
