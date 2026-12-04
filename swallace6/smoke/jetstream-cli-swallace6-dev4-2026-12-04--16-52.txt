@@ -1,0 +1,61 @@
+Benchmark: Jetstream CLI
+Date: 2026-12-04 16:52:52
+User: swallace6
+Branch: dev4
+Commit: 93efff4f9b57eb1ed0aba91d25a92ad464299b61
+----------------------------------------
+container.present: false
+cpu: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+cpu.temp: null
+cpu_cores: 2
+cpu_count: 4
+cpu_threads: 4
+date: '2026-12-04 16:52:52.453697'
+frequency: 2701.0
+gpu.present: false
+mem.available: 2.8 GiB
+mem.free: 2.8 GiB
+mem.percent: 82.4%
+mem.total: 15.9 GiB
+mem.used: 13.1 GiB
+net.high_speed: false
+net.interfaces: []
+numa.present: false
+platform.version: !!python/tuple
+- '10'
+- 10.0.19045
+- SP0
+- Multiprocessor Free
+python: 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]
+python.pip: 26.2.2
+python.version: 3.15.2
+sys.platform: win32
+thermal.present: false
+uname.machine: AMD64
+uname.node: Anie-Wallace
+uname.processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+uname.release: '10'
+uname.system: Windows
+uname.version: 10.0.19045
+user: swallace6
+
+
+--- Benchmark Results (Current Thread) ---
+Timer                          Status     Time (s)   Sum (s)    Msg
+----------------------------------------------------------------------
+provider_list                  ok         0.043      0.043      
+provider_set                   ok         0.029      0.029      
+start                          ok         85.289     85.289     
+list                           ok         0.926      0.926      
+run                            ok         2.426      2.426      
+stop                           ok         2.787      2.787      
+security-group                 ok         1.066      1.066      
+ssh-config                     ok         0.025      0.025      
+delete                         ok         4.535      4.535      
+image                          ok         2.59       2.59       
+flavor                         ok         1.085      1.085      
+key_list                       ok         1.079      1.079      
+key_list_all                   ok         26.947     26.947     
+key_upload                     ok         0.835      0.835      
+key_delete                     ok         0.542      0.542      
+

@@ -1,0 +1,131 @@
+{
+    "experiment": {
+        "benchmark": "Jetstream CLI",
+        "date": "2026-12-04T16:52:53.581087",
+        "user": "swallace6",
+        "branch": "dev4",
+        "commit": "93efff4f9b57eb1ed0aba91d25a92ad464299b61"
+    },
+    "system": {
+        "platform": {
+            "system": "Windows",
+            "release": "10",
+            "version": "10.0.19045",
+            "machine": "AMD64",
+            "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+            "node": "Anie-Wallace",
+            "platform_version": "10.0.19045",
+            "sys_platform": "win32",
+            "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+            "python_version": "3.15.2",
+            "python_pip": null
+        }
+    },
+    "timers": [
+        {
+            "name": "provider_list",
+            "status": "ok",
+            "time": 0.0429,
+            "sum": 0.0429,
+            "msg": null
+        },
+        {
+            "name": "provider_set",
+            "status": "ok",
+            "time": 0.0292,
+            "sum": 0.0292,
+            "msg": null
+        },
+        {
+            "name": "start",
+            "status": "ok",
+            "time": 85.2886,
+            "sum": 85.2886,
+            "msg": null
+        },
+        {
+            "name": "list",
+            "status": "ok",
+            "time": 0.9259,
+            "sum": 0.9259,
+            "msg": null
+        },
+        {
+            "name": "run",
+            "status": "ok",
+            "time": 2.426,
+            "sum": 2.426,
+            "msg": null
+        },
+        {
+            "name": "stop",
+            "status": "ok",
+            "time": 2.7874,
+            "sum": 2.7874,
+            "msg": null
+        },
+        {
+            "name": "security-group",
+            "status": "ok",
+            "time": 1.0665,
+            "sum": 1.0665,
+            "msg": null
+        },
+        {
+            "name": "ssh-config",
+            "status": "ok",
+            "time": 0.0251,
+            "sum": 0.0251,
+            "msg": null
+        },
+        {
+            "name": "delete",
+            "status": "ok",
+            "time": 4.5349,
+            "sum": 4.5349,
+            "msg": null
+        },
+        {
+            "name": "image",
+            "status": "ok",
+            "time": 2.5895,
+            "sum": 2.5895,
+            "msg": null
+        },
+        {
+            "name": "flavor",
+            "status": "ok",
+            "time": 1.0845,
+            "sum": 1.0845,
+            "msg": null
+        },
+        {
+            "name": "key_list",
+            "status": "ok",
+            "time": 1.0795,
+            "sum": 1.0795,
+            "msg": null
+        },
+        {
+            "name": "key_list_all",
+            "status": "ok",
+            "time": 26.9471,
+            "sum": 26.9471,
+            "msg": null
+        },
+        {
+            "name": "key_upload",
+            "status": "ok",
+            "time": 0.8353,
+            "sum": 0.8353,
+            "msg": null
+        },
+        {
+            "name": "key_delete",
+            "status": "ok",
+            "time": 0.5424,
+            "sum": 0.5424,
+            "msg": null
+        }
+    ]
+}
