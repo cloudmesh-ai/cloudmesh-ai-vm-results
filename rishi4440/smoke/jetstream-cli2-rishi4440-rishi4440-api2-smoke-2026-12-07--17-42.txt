@@ -1,0 +1,82 @@
+Benchmark: jetstream-cli2
+Date: 2026-12-07 17:42:17
+User: rishi4440
+Branch: rishi4440/api2-smoke
+Commit: a03979769c0c30919aead011d94f7242022c5762
+----------------------------------------
+BUG_REPORT_URL: https://bugs.launchpad.net/ubuntu/
+DISTRIB_CODENAME: jammy
+DISTRIB_DESCRIPTION: Ubuntu 22.04.5 LTS
+DISTRIB_ID: Ubuntu
+DISTRIB_RELEASE: '22.04'
+HOME_URL: https://www.ubuntu.com/
+ID: ubuntu
+ID_LIKE: debian
+NAME: Ubuntu
+PRETTY_NAME: Ubuntu 22.04.5 LTS
+PRIVACY_POLICY_URL: https://www.ubuntu.com/legal/terms-and-policies/privacy-policy
+SUPPORT_URL: https://help.ubuntu.com/
+UBUNTU_CODENAME: jammy
+VERSION: 22.04.5 LTS (Jammy Jellyfish)
+VERSION_CODENAME: jammy
+VERSION_ID: '22.04'
+container.present: false
+cpu: Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+cpu.temp: "47.0\xB0C"
+cpu_cores: 6
+cpu_count: 12
+cpu_threads: 12
+date: '2026-12-07 17:42:17.477170'
+frequency: 4300.11425
+gpu.available_vram: 4.3 GiB
+gpu.power_draw: 99.75W
+gpu.present: true
+gpu.temperature: "68\xB0C"
+gpu.total_vram: 8.0 GiB
+gpu.used_vram: 3.7 GiB
+gpu.utilization: 100%
+gpu.vendor: NVIDIA
+mem.active: 9.0 GiB
+mem.available: 20.5 GiB
+mem.free: 2.5 GiB
+mem.inactive: 9.6 GiB
+mem.percent: 34.6%
+mem.total: 31.3 GiB
+mem.used: 10.8 GiB
+net.high_speed: false
+net.interfaces: []
+numa.count: 1
+numa.nodes:
+- node0
+numa.present: true
+python: 3.15.2 (main, Dec  1 2026, 15:54:49) [Clang 23.1.3 ]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: linux
+thermal.present: true
+uname.machine: x86_64
+uname.node: workshop-MS-7B18
+uname.processor: x86_64
+uname.release: 6.8.0-136-generic
+uname.system: Linux
+uname.version: '#136~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul  3 16:29:11 UTC '
+user: rishi4440
+
+--- Benchmark Results (Current Thread) ...
+Timer         Status  Time (s) Msg
+----------------------------------
+Provider List ok      0.015    
+Provider Set  ok      0.008    
+Start         ok      92.461   
+List          ok      0.865    
+Images        ok      1.298    
+Flavors       ok      0.545    
+Key Upload    ok      1.022    
+Key Delete    ok      0.357    
+Sg            ok      0.487    
+Ssh Config    ok      1.769    
+Shelve        ok      27.337   
+Unshelve      ok      27.542   
+Stop          ok      33.02    
+Delete        ok      16.712   
+Verify Remove ok      0.854    
