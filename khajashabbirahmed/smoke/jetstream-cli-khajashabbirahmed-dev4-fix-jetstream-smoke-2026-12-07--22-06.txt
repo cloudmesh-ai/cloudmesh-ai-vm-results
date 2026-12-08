@@ -1,0 +1,60 @@
+Benchmark: Jetstream CLI
+Date: 2026-12-07 22:06:23
+User: khajashabbirahmed
+Branch: dev4/fix-jetstream-smoke
+Commit: 062aa1386fbf5773ca2bdb4be018f6decce4d6aa
+----------------------------------------
+container.present: false
+cpu: Apple M4
+cpu.temp: null
+cpu_cores: 10
+cpu_count: 10
+cpu_threads: 10
+date: '2026-12-07 22:06:23.743148'
+frequency: 4
+gpu.note: Unified Memory
+gpu.present: true
+gpu.total_vram: 16.0 GiB
+gpu.vendor: Apple
+mem.active: 4.2 GiB
+mem.available: 4.5 GiB
+mem.free: 63.6 MiB
+mem.inactive: 4.3 GiB
+mem.percent: 71.6%
+mem.total: 16.0 GiB
+mem.used: 6.1 GiB
+mem.wired: 1.8 GiB
+net.high_speed: false
+net.interfaces: []
+numa.present: false
+platform.version: '15.6'
+python: 3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: darwin
+thermal.present: false
+uname.machine: arm64
+uname.node: Khajas-MacBook-Air.local
+uname.processor: arm
+uname.release: 24.6.0
+uname.system: Darwin
+uname.version: 'Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132'
+user: khajashabbirahmed
+
+--- Benchmark Results (Current Thread) ...
+Timer          Status  Time (s) Msg
+-----------------------------------
+Provider List  ok      0.018    
+Provider Set   ok      0.002    
+Start          ok      80.875   
+List           ok      0.92     
+Run            ok      3.834    
+Key List       ok      0.883    
+Key List All   ok      0.001    
+Key Upload     ok      0.987    
+Key Delete     ok      0.781    
+Stop           ok      2.835    
+Security-Group ok      0.819    
+Delete         ok      3.926    
+Image          ok      1.435    
+Flavor         ok      0.637    

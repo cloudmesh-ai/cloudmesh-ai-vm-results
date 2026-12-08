@@ -1,0 +1,24 @@
+{
+    "experiment": {
+        "benchmark": "Jetstream CLI",
+        "date": "2026-12-07T22:06:23.820643",
+        "user": "khajashabbirahmed",
+        "branch": "dev4/fix-jetstream-smoke",
+        "commit": "062aa1386fbf5773ca2bdb4be018f6decce4d6aa"
+    },
+    "system": {
+        "platform": {
+            "system": "Darwin",
+            "release": "24.6.0",
+            "version": "Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132",
+            "machine": "arm64",
+            "processor": "arm",
+            "node": "Khajas-MacBook-Air.local",
+            "platform_version": "15.6",
+            "sys_platform": "darwin",
+            "python": "3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]",
+            "python_version": "3.15.2",
+            "python_pip": null
+        }
+    }
+}
