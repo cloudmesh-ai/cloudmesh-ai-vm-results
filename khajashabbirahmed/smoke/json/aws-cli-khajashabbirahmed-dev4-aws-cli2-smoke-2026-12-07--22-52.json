@@ -1,0 +1,24 @@
+{
+    "experiment": {
+        "benchmark": "aws CLI",
+        "date": "2026-12-07T22:52:04.178547",
+        "user": "khajashabbirahmed",
+        "branch": "dev4/aws-cli2-smoke",
+        "commit": "d6b86adcda09b4bdb49f03c5aaf9dd768a78f6cd"
+    },
+    "system": {
+        "platform": {
+            "system": "Darwin",
+            "release": "24.6.0",
+            "version": "Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132",
+            "machine": "arm64",
+            "processor": "arm",
+            "node": "Mac.lan",
+            "platform_version": "15.6",
+            "sys_platform": "darwin",
+            "python": "3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]",
+            "python_version": "3.15.2",
+            "python_pip": null
+        }
+    }
+}

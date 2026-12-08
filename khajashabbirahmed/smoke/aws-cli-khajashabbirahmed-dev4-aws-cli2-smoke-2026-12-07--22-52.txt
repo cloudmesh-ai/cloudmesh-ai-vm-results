@@ -1,0 +1,56 @@
+Benchmark: aws CLI
+Date: 2026-12-07 22:52:04
+User: khajashabbirahmed
+Branch: dev4/aws-cli2-smoke
+Commit: d6b86adcda09b4bdb49f03c5aaf9dd768a78f6cd
+----------------------------------------
+container.present: false
+cpu: Apple M4
+cpu.temp: null
+cpu_cores: 10
+cpu_count: 10
+cpu_threads: 10
+date: '2026-12-07 22:52:04.133969'
+frequency: 4
+gpu.note: Unified Memory
+gpu.present: true
+gpu.total_vram: 16.0 GiB
+gpu.vendor: Apple
+mem.active: 3.4 GiB
+mem.available: 4.1 GiB
+mem.free: 790.7 MiB
+mem.inactive: 3.3 GiB
+mem.percent: 74.2%
+mem.total: 16.0 GiB
+mem.used: 5.2 GiB
+mem.wired: 1.9 GiB
+net.high_speed: false
+net.interfaces: []
+numa.present: false
+platform.version: '15.6'
+python: 3.15.2 (v3.15.2:5e58eaad7c5, Oct 25 2026, 14:19:34) [Clang 21.0.0 (clang-2100.1.1.101)]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: darwin
+thermal.present: false
+uname.machine: arm64
+uname.node: Mac.lan
+uname.processor: arm
+uname.release: 24.6.0
+uname.system: Darwin
+uname.version: 'Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132'
+user: khajashabbirahmed
+
+--- Benchmark Results (Current Thread) ...
+Timer         Status  Time (s) Msg
+----------------------------------
+Images        ok      15.979   
+Flavors       ok      0.066    
+Start         ok      7.605    
+List          ok      0.292    
+Key Upload    ok      0.007    
+Sg            ok      0.003    
+Ssh Config    ok      0.002    
+Stop          ok      0.718    
+Delete        ok      0.663    
+Verify Remove ok      0.288    
