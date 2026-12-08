@@ -1,0 +1,74 @@
+Benchmark: jetstream-safe-cli
+Date: 2026-12-01 18:21:13
+User: aless
+Branch: fix/doctor-json-environment-checks
+Commit: f32ff7b91991bffee6e654b705bb8ea323b34ed8
+----------------------------------------
+BUG_REPORT_URL: https://bugs.launchpad.net/ubuntu/
+DISTRIB_CODENAME: noble
+DISTRIB_DESCRIPTION: Ubuntu 24.04.3 LTS
+DISTRIB_ID: Ubuntu
+DISTRIB_RELEASE: '24.04'
+HOME_URL: https://www.ubuntu.com/
+ID: ubuntu
+ID_LIKE: debian
+LOGO: ubuntu-logo
+NAME: Ubuntu
+PRETTY_NAME: Ubuntu 24.04.3 LTS
+PRIVACY_POLICY_URL: https://www.ubuntu.com/legal/terms-and-policies/privacy-policy
+SUPPORT_URL: https://help.ubuntu.com/
+UBUNTU_CODENAME: noble
+VERSION: 24.04.3 LTS (Noble Numbat)
+VERSION_CODENAME: noble
+VERSION_ID: '24.04'
+container.present: false
+cpu: Intel(R) Core(TM) Ultra 9 275HX
+cpu.temp: null
+cpu_cores: 24
+cpu_count: 24
+cpu_threads: 24
+date: '2026-12-01 18:21:13.675054'
+frequency: 3072.0
+gpu.available_vram: 11.9 GiB
+gpu.power_draw: 17.01W
+gpu.present: true
+gpu.temperature: "43\xB0C"
+gpu.total_vram: 11.9 GiB
+gpu.used_vram: 0 Bytes
+gpu.utilization: 0%
+gpu.vendor: NVIDIA
+mem.active: 160.3 MiB
+mem.available: 14.5 GiB
+mem.free: 14.4 GiB
+mem.inactive: 245.1 MiB
+mem.percent: 5.3%
+mem.total: 15.3 GiB
+mem.used: 832.3 MiB
+net.high_speed: false
+net.interfaces: []
+numa.count: 1
+numa.nodes:
+- node0
+numa.present: true
+python: 3.15.2 (main, Nov 11 2026, 00:19:20) [Clang 23.1.3 ]
+python.pip: '26.3'
+python.version: 3.15.2
+sys.platform: linux
+thermal.present: false
+uname.machine: x86_64
+uname.node: AleParadise
+uname.processor: x86_64
+uname.release: 6.6.87.2-microsoft-standard-WSL2
+uname.system: Linux
+uname.version: '#1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025'
+user: aless
+
+
+--- Benchmark Results (Current Thread) ---
+Timer                          Status     Time (s)   Sum (s)    Msg
+----------------------------------------------------------------------
+jetstream_safe_start           ok         29.259     29.259     
+jetstream_safe_list            ok         1.904      1.904      
+jetstream_safe_delete          ok         5.054      5.054      
+jetstream_safe_verify_deleted  ok         11.409     11.409     
+
