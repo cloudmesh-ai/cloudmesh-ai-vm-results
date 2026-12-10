@@ -1,1 +1,12 @@
-a
+| Date | Time (EST) | Time (CST) | Student | e-mail | Project Name | project.md | docs | code | repo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 12/10 | 5:15 PM | 4:15 PM | Khalidou Bass | kbass4@luc.edu | AI-Assisted Cloud Monitoring & Troubleshooting Dashboard | [project.md](https://github.com/cloudmesh-ai-luc/kbass/blob/main/docs/project/project.md) | [docs](https://cloudmesh-ai-luc.github.io/kbass/) | [code](https://github.com/cloudmesh-ai-luc/kbass) | [kbass4](https://github.com/cloudmesh-ai-luc/kbass) |
+| 12/10 | 5:30 PM | 4:30 PM | V. Rideaux | vrideaux@luc.edu | Secure AI-Powered REST Microservice with Automated DevSecOps Pipeline | [project.md](https://github.com/cloudmesh-ai-luc/vrideauxx/blob/main/docs/project/project.md) | [docs](https://github.com/cloudmesh-ai-luc/vrideauxx/tree/main/docs) | [code](https://github.com/cloudmesh-ai-luc/vrideauxx) | [vrideauxx](https://github.com/cloudmesh-ai-luc/vrideauxx) |
+| 12/10 | 5:45 PM | 4:45 PM | Rushikesh Shirsat | rshirsat@luc.edu | RAG Log Investigator for an E-Commerce Application | [project.md](https://github.com/cloudmesh-ai-luc/rishi4440/blob/main/project/project.md) | [docs](https://github.com/cloudmesh-ai-luc/rishi4440/blob/main/project/README.md) | [code](https://github.com/cloudmesh-ai-luc/rishi4440/tree/main/project/scripts) | [rishi4440](https://github.com/cloudmesh-ai-luc/rishi4440) |
+| 12/10 | 6:00 PM | 5:00 PM | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
+| 12/10 | 6:15 PM | 5:15 PM | Khaja Shabbir Ahmed | kahmed5@luc.edu | InferScale: One ML Inference Service on Three Clouds with cmx vm | [project.md](https://github.com/cloudmesh-ai-luc/shabbir04/blob/main/project/project.md) | [docs](https://cloudmesh-ai-luc.github.io/shabbir04/) | [code](https://github.com/cloudmesh-ai-luc/shabbir04) | [shabbir04](https://github.com/cloudmesh-ai-luc/shabbir04) |
+| 12/10 | 6:30 PM | 5:30 PM | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
+| 12/10 | 6:45 PM | 5:45 PM | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
+| 12/10 | 7:00 PM | 6:00 PM | Samaira Stewart | sstewart@luc.edu | 911 Call Center Analysis and Cloud-Based Emergency Triage System | [project.md](https://github.com/cloudmesh-ai-luc/sstewart/blob/main/docs/project/project.md)| [docs](https://cloudmesh-ai-luc.github.io/sstewart/) | [code](https://github.com/cloudmesh-ai-luc/sstewart) | [sstewart](https://github.com/cloudmesh-ai-luc/sstewart) |
+
+Class ends at 7:45pm (EST)
